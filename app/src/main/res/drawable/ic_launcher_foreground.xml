@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Styled QR Code - Center in 66x66 safe zone (21 to 87) -->
+    <!-- Top Left Corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30h18v18h-18zM34,34v10h10v-10z" />
+    <!-- Top Right Corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,30h18v18h-18zM64,34v10h10v-10z" />
+    <!-- Bottom Left Corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,60h18v18h-18zM34,64v10h10v-10z" />
+    <!-- Data dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60h6v6h-6zM72,60h6v6h-6zM60,72h6v6h-6zM72,72h6v6h-6zM50,30h6v6h-6zM50,42h6v6h-6zM50,60h6v6h-6zM50,72h6v6h-6zM30,51h6v6h-6zM42,51h6v6h-6zM60,51h6v6h-6zM72,51h6v6h-6z" />
+    <!-- Scanning Beam - Vibrant accent color -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M24,53h60v2h-60z" />
+</vector>

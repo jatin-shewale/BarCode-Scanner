@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.BarCodeScanner" parent="Theme.MaterialComponents.Light" />
+</resources>
